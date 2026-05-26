@@ -1,0 +1,51 @@
+# Fufa Abbas - Site Profissional TODO
+
+## Concluído
+- [x] Site profissional completo com todas as seções (Hero, Sobre, Serviços, Metodologia, Ebooks, Contato)
+- [x] Identidade visual Elevare implementada (verde #4a644e, laranja #c86907, bege #e8e0d5)
+- [x] Fotos profissionais reais integradas
+- [x] Seção Método Elevare com 3 pilares (Experiência, Estratégia, Cultura)
+- [x] Seção Ebooks com 8 ebooks individuais + 1 combo
+- [x] Copy persuasivo e magnético para todos os ebooks
+- [x] Site publicado em fufaabbas.com
+- [x] Upgrade Full-Stack (db, server, user)
+- [x] Instalação do Stripe
+- [x] Tabela de pedidos (orders) no banco de dados
+- [x] Router tRPC com endpoints de checkout (createCheckout, listProducts, getOrderBySession)
+- [x] Arquivo de produtos (products.ts) com todos os 9 produtos e preços
+- [x] Webhook Stripe para confirmar pedidos e notificar proprietária
+- [x] Página de sucesso (/sucesso) com detalhes do pedido e próximos passos
+- [x] Seção de ebooks atualizada com botões de compra Stripe
+- [x] Combo em destaque com lista de bônus
+- [x] Ebooks individuais em grid 4 colunas
+
+## Pendente
+- [ ] Configurar webhook URL no painel Stripe (após publicação)
+- [ ] Testar fluxo completo de compra em produção
+- [ ] Configurar entrega automática dos ebooks por email
+- [ ] Integração Calendly para agendamento
+- [ ] Depoimentos reais de clientes
+- [ ] Blog
+- [x] Substituir botões de checkout Stripe pelos links diretos da Hotmart na seção de ebooks
+- [x] Pop-up de captura de leads (aparece após 30s ou ao tentar sair) - FUNCIONANDO 100%
+- [x] Seção de FAQ com perguntas frequentes sobre os ebooks
+- [x] Adicionar FAQ no menu de navegação
+- [x] Remover blocos vazios da seção Método Elevare
+- [x] Corrigir texto do FAQ: público-alvo sem limitar profissionais
+- [x] Reposicionar seção Método Elevare logo após a apresentação (AboutSection)
+- [x] Remover bônus da Masterclass do combo na seção de ebooks
+- [x] Ajustar hero mobile: logo Elevare + frase de impacto aparecem antes da foto
+- [x] Corrigir ícone quebrado no hero mobile
+- [x] Garantir esfumaçado nos pés da foto hero mobile
+- [x] Atualizar frase hero mobile para algo mais impactante
+- [x] Corrigir os dois logos/ícones quebrados (header e hero mobile)
+- [x] Fonte mais elegante na linha "O Método Elevare muda isso." no hero mobile
+- [x] Página /diagnostico com diagnóstico interativo completo (identidade Elevare, resultado por área, CTA suave)
+- [x] Captura de leads no diagnóstico: tela com nome, telefone e e-mail antes do resultado
+- [x] Salvar leads no banco de dados com perfil e score do diagnóstico
+- [x] Notificar Fufa por e-mail/notificação a cada novo lead
+- [x] Página /admin/leads com tabela de leads, filtros por perfil e data
+- [x] Rota protegida /admin/leads (apenas admin)
+- [x] Exportar leads para CSV na página de admin
+- [x] Reformular diagnóstico: afirmações com slider 0-10, paleta Elevare, agrupado por categoria
+-- [x] Adicionar 2 afirmações de retenção/fidelização no diagnóstico e remover travesões
